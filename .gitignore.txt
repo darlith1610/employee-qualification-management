@@ -1,0 +1,14 @@
+# Backend (.NET)
+BE/EmployeeQualificationAPI/.vs/
+BE/EmployeeQualificationAPI/*.vsidx
+BE/EmployeeQualificationAPI/bin/
+BE/EmployeeQualificationAPI/obj/
+BE/EmployeeQualificationAPI/*.suo
+BE/EmployeeQualificationAPI/*.user
+BE/EmployeeQualificationAPI/*.sln.docstates
+
+# Frontend (Vite/React)
+FE/employee-qualification-mn/node_modules/
+FE/employee-qualification-mn/dist/
+FE/employee-qualification-mn/.env
+FE/employee-qualification-mn/.cache/

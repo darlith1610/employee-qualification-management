@@ -1,0 +1,12 @@
+@EmployeeQualificationAPI_HostAddress = http://localhost:5143
+
+GET {{EmployeeQualificationAPI_HostAddress}}/api/Employees
+Accept: application/json
+
+###
+GET {{EmployeeQualificationAPI_HostAddress}}/api/Qualifications
+Accept: application/json
+
+###
+GET {{EmployeeQualificationAPI_HostAddress}}/api/EmployeeQualifications
+Accept: application/json

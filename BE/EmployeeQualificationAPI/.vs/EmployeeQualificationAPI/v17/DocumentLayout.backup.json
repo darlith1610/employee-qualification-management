@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\models\\qualification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\models\\qualification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\models\\employeequalification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\models\\employeequalification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\data\\employeequalificationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\data\\employeequalificationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\controllers\\qualificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\controllers\\qualificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\controllers\\employeequalificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\controllers\\employeequalificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\employeequalificationapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\employeequalificationapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\migrations\\20250918065554_aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\migrations\\20250918065554_aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\migrations\\20250918023545_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\migrations\\20250918023545_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\migrations\\20250917062530_initalcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\migrations\\20250917062530_initalcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\migrations\\20250917042758_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\migrations\\20250917042758_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|c:\\users\\mixicomputer\\documents\\employee-qualification-management\\be\\employeequalificationapi\\employeequalificationapi\\migrations\\20250917043927_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B392E71-5DEC-4AF0-B11B-1D47D2A6664E}|EmployeeQualificationAPI\\EmployeeQualificationAPI.csproj|solutionrelative:employeequalificationapi\\migrations\\20250917043927_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeQualificationAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T03:58:03.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAALkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:59:47.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T07:05:31.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeQualificationContext.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Data\\EmployeeQualificationContext.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Data\\EmployeeQualificationContext.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Data\\EmployeeQualificationContext.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Data\\EmployeeQualificationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:57:38.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvykAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:58:21.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Qualification.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\Qualification.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Models\\Qualification.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\Qualification.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Models\\Qualification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:55:26.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeQualification.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\EmployeeQualification.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Models\\EmployeeQualification.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\EmployeeQualification.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Models\\EmployeeQualification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:56:09.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:54:29.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QualificationController.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\QualificationController.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Controllers\\QualificationController.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\QualificationController.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Controllers\\QualificationController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:04:34.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeQualificationController.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\EmployeeQualificationController.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Controllers\\EmployeeQualificationController.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Controllers\\EmployeeQualificationController.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Controllers\\EmployeeQualificationController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:11:19.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250918065554_aaa.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250918065554_aaa.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250918065554_aaa.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250918065554_aaa.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250918065554_aaa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:55:54.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250918023545_initial.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250918023545_initial.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250918023545_initial.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250918023545_initial.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250918023545_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T02:35:45.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250917050505_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250917050505_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T05:05:06.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250917062530_InitalCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917062530_InitalCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250917062530_InitalCreate.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917062530_InitalCreate.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250917062530_InitalCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:25:31.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250917042758_UpdateModels.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917042758_UpdateModels.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250917042758_UpdateModels.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917042758_UpdateModels.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250917042758_UpdateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:27:59.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeQualificationAPI.http",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\EmployeeQualificationAPI.http",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\EmployeeQualificationAPI.http",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\EmployeeQualificationAPI.http",
+              "RelativeToolTip": "EmployeeQualificationAPI\\EmployeeQualificationAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-17T04:44:14.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250917043927_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917043927_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeQualificationAPI\\Migrations\\20250917043927_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MixiComputer\\Documents\\employee-qualification-management\\BE\\EmployeeQualificationAPI\\EmployeeQualificationAPI\\Migrations\\20250917043927_InitialCreate.cs",
+              "RelativeToolTip": "EmployeeQualificationAPI\\Migrations\\20250917043927_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T04:39:27.824Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
